@@ -1,0 +1,23 @@
+{
+  "name": "sanatan-i",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "check": "node scripts/check-dates.mjs",
+    "icons": "node scripts/generate-icons.mjs",
+    "tts": "node scripts/generate-tts.mjs"
+  },
+  "dependencies": {
+    "@fontsource/noto-sans-telugu": "^5.3.1",
+    "@fontsource/source-serif-4": "^5.3.2",
+    "astronomy-engine": "^2.1.19"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.6",
+    "vite": "^8.4.2",
+    "vite-plugin-pwa": "^2.0.0"
+  }
+}
