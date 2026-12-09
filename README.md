@@ -134,13 +134,13 @@ With no key, `npm run tts` prints a short note and leaves the manifest with `"ge
 
 ## Hosting on GitHub Pages
 
-This copy is not published. When you want it public:
+This repository publishes a project site at https://ravikiranb205.github.io/sanatan-i/.
 
-1. Create a GitHub repository and push this project. Do not commit `node_modules` or `dist`.
-2. In the repository settings, open **Pages** and set the source to **GitHub Actions**.
-3. The workflow in `.github/workflows/pages.yml` runs `npm ci` and `npm run build`, then deploys the `dist` folder. The site’s asset paths are relative (`base: "./"`), so it works as a project site (`https://<user>.github.io/<repo>/`) or as a user site.
-4. Pages serves HTTPS, which the service worker needs. After the first visit, the app opens from the home screen without a network.
-5. If you generated mp3 files, commit them before the build so they are inside `dist`.
+`.github/workflows/pages.yml` runs on every push to `main`. It runs `npm ci` and `npm run build`, then deploys the `dist` folder. Asset paths are relative (`base: "./"` in `vite.config.js`). The manifest `start_url` and `scope` are `./`, and the service worker is registered as `./sw.js` with scope `./`. From `https://ravikiranb205.github.io/sanatan-i/` those resolve inside `/sanatan-i/`, so the page, the manifest, and the worker stay on the project site. The same relative paths also work at the root of a user site.
+
+Before the first deploy can publish, open **Settings**, then **Pages**, and under **Build and deployment** set **Source** to **GitHub Actions**. The workflow passes `enablement: true` to `actions/configure-pages`, which asks GitHub to create the Pages site. The token Actions provides cannot do that administration step, so the source still has to be selected once. Later pushes to `main` publish on their own.
+
+Pages serves HTTPS, which the service worker needs. After the first visit, the home-screen app opens without a network. Do not commit `node_modules` or `dist`. If you generated mp3 files, commit them before the build so they are inside `dist`.
 
 There is no server to configure, and no API key is required for the hosted site.
 

@@ -35,5 +35,12 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      # enablement asks the API to create the Pages site when it is missing.
+      # The default GITHUB_TOKEN cannot administer the repository, so this
+      # succeeds only after Settings > Pages > Source is GitHub Actions.
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
       - id: deployment
         uses: actions/deploy-pages@v4
