@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "language": "te-IN",
+  "notes": "Mantras ship now. guides[] is the Release 2 pooja shape: each step has the same lines[] the speech script already reads.",
+  "mantras": [
+    {
+      "id": "om",
+      "title": { "te": "ఓం", "en": "Om" },
+      "lines": [
+        {
+          "id": "om-line",
+          "text": "ఓం",
+          "devanagari": "ॐ",
+          "transliteration": "Om",
+          "lang": "te"
+        }
+      ],
+      "meaning": {
+        "te": "మంత్రాలకు ముందు పలికే ఆది నాదం.",
+        "en": "The primordial sound, often chanted before another mantra."
+      }
+    },
+    {
+      "id": "om-namah-shivaya",
+      "title": { "te": "ఓం నమః శివాయ", "en": "Om Namah Shivaya" },
+      "lines": [
+        {
+          "id": "om-namah-shivaya-line",
+          "text": "ఓం నమః శివాయ",
+          "devanagari": "ॐ नमः शिवाय",
+          "transliteration": "Om Namah Shivaya",
+          "lang": "te"
+        }
+      ],
+      "meaning": {
+        "te": "శివునికి నమస్కారం. పంచాక్షరి మంత్రం.",
+        "en": "A salutation to Shiva. The five-syllable mantra."
+      }
+    },
+    {
+      "id": "om-namo-narayanaya",
+      "title": { "te": "ఓం నమో నారాయణాయ", "en": "Om Namo Narayanaya" },
+      "lines": [
+        {
+          "id": "om-namo-narayanaya-line",
+          "text": "ఓం నమో నారాయణాయ",
+          "devanagari": "ॐ नमो नारायणाय",
+          "transliteration": "Om Namo Narayanaya",
+          "lang": "te"
+        }
+      ],
+      "meaning": {
+        "te": "నారాయణునికి నమస్కారం. విష్ణు అష్టాక్షరి.",
+        "en": "A salutation to Narayana. The eight-syllable mantra of Vishnu."
+      }
+    },
+    {
+      "id": "gayatri",
+      "title": { "te": "గాయత్రి మంత్రం", "en": "Gayatri Mantra" },
+      "lines": [
+        {
+          "id": "gayatri-vyahriti",
+          "text": "ఓం భూర్భువః స్వః",
+          "devanagari": "ॐ भूर्भुवः स्वः",
+          "transliteration": "Om Bhur Bhuvah Svah",
+          "lang": "te"
+        },
+        {
+          "id": "gayatri-savitu",
+          "text": "తత్సవితుర్వరేణ్యం భర్గో దేవస్య ధీమహి",
+          "devanagari": "तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि",
+          "transliteration": "Tat Savitur Varenyam Bhargo Devasya Dhimahi",
+          "lang": "te"
+        },
+        {
+          "id": "gayatri-dhiyo",
+          "text": "ధియో యో నః ప్రచోదయాత్",
+          "devanagari": "धियो यो नः प्रचोदयात्",
+          "transliteration": "Dhiyo Yo Nah Prachodayat",
+          "lang": "te"
+        }
+      ],
+      "meaning": {
+        "te": "సవితృ దేవుని కాంతి మన బుద్ధిని ప్రకాశింపజేయాలని ప్రార్థన.",
+        "en": "A prayer that the light of Savitr illumine the mind."
+      }
+    },
+    {
+      "id": "hare-rama",
+      "title": { "te": "హరే రామ హరే కృష్ణ", "en": "Hare Rama Hare Krishna" },
+      "lines": [
+        {
+          "id": "hare-rama-line",
+          "text": "హరే రామ హరే రామ రామ రామ హరే హరే",
+          "devanagari": "हरे राम हरे राम राम राम हरे हरे",
+          "transliteration": "Hare Rama Hare Rama Rama Rama Hare Hare",
+          "lang": "te"
+        },
+        {
+          "id": "hare-krishna-line",
+          "text": "హరే కృష్ణ హరే కృష్ణ కృష్ణ కృష్ణ హరే హరే",
+          "devanagari": "हरे कृष्ण हरे कृष्ण कृष्ण कृष्ण हरे हरे",
+          "transliteration": "Hare Krishna Hare Krishna Krishna Krishna Hare Hare",
+          "lang": "te"
+        }
+      ],
+      "meaning": {
+        "te": "రామ, కృష్ణ నామాల మహామంత్రం.",
+        "en": "The mahamantra of the names of Rama and Krishna."
+      }
+    },
+    {
+      "id": "om-gam-ganapataye",
+      "title": { "te": "ఓం గం గణపతయే నమః", "en": "Om Gam Ganapataye Namaha" },
+      "lines": [
+        {
+          "id": "om-gam-ganapataye-line",
+          "text": "ఓం గం గణపతయే నమః",
+          "devanagari": "ॐ गं गणपतये नमः",
+          "transliteration": "Om Gam Ganapataye Namaha",
+          "lang": "te"
+        }
+      ],
+      "meaning": {
+        "te": "గణపతికి నమస్కారం. పూజ మొదట్లో చెప్పే మంత్రం.",
+        "en": "A salutation to Ganesha, often the first mantra of a puja."
+      }
+    }
+  ],
+  "guides": []
+}
